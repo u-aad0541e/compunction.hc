@@ -439,6 +439,8 @@ a {
     align-items: center;
     display: flex;
     gap: var(--spacing);
+    justify-content: space-between;
+    width: 100%;
 }
 
 .button-theme-toggle {
@@ -1141,6 +1143,31 @@ a {
     padding-top: 1rem;
 }
 
+.merch-section {
+    max-width: 58rem;
+}
+
+.merch-teaser {
+    background:
+        repeating-linear-gradient(0deg, rgb(255 255 255 / 0.025) 0 1px, transparent 1px 5px),
+        linear-gradient(135deg, rgb(32 32 32 / 0.95), rgb(7 7 7 / 0.98));
+    border: 1px solid rgb(255 255 255 / 0.24);
+    border-left: 3px solid var(--color-accent);
+    margin-inline: auto;
+    max-width: 42rem;
+    padding: clamp(1.25rem, 4vw, 2.5rem);
+    text-align: center;
+}
+
+.merch-status {
+    color: var(--color-accent);
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    margin-bottom: 0.75rem;
+    text-transform: uppercase;
+}
+
 .container-audio,
 .container-video {
     border: 1px solid rgb(243 231 212 / 0.32);
@@ -1289,6 +1316,11 @@ a {
 }
 
 @media (max-width: 40em) {
+    .header .logo {
+        height: 2.25rem;
+        width: 2.25rem;
+    }
+
     .hero {
         justify-content: flex-start;
         min-height: calc(100svh - var(--nav-main-height));
@@ -1296,7 +1328,7 @@ a {
     }
 
     .hero .wrapper-logo {
-        width: min(76vw, 40svh, 25rem);
+        width: min(64vw, 16rem);
     }
 
     .hero-copy {
@@ -1367,7 +1399,7 @@ a {
     }
 
     .hero .wrapper-logo {
-        width: min(72vw, 34svh, 22rem);
+        width: min(62vw, 14rem);
     }
 
     .hero-copy {
@@ -1476,7 +1508,8 @@ a {
 }
 
 :root[data-theme="light"] .member,
-:root[data-theme="light"] .box-release {
+:root[data-theme="light"] .box-release,
+:root[data-theme="light"] .merch-teaser {
     background:
         repeating-linear-gradient(0deg, rgb(36 33 29 / 0.035) 0 1px, transparent 1px 5px),
         linear-gradient(135deg, rgb(255 255 255 / 0.94), rgb(229 224 215 / 0.96));
@@ -1494,6 +1527,7 @@ a {
 
 :root[data-theme="light"] .section.is-centered p,
 :root[data-theme="light"] .box-release-info p,
+:root[data-theme="light"] .merch-teaser > p:not(.merch-status),
 :root[data-theme="light"] .nav-footer a,
 :root[data-theme="light"] .footer-meta {
     color: rgb(36 33 29 / 0.78);
