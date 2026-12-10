@@ -6,7 +6,7 @@ Minimal JavaScript included for better UX.
 
 ## Demo
 
-[View the full demo] https://diki-78.github.io/compunction.hc/
+[View the full demo] https://compunctionhc.vercel.app/
 
 ## Features
 
