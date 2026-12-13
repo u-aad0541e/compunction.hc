@@ -477,20 +477,21 @@ a {
 .nav-main {
     display: flex;
     gap: var(--spacing);
+}
 
-    & a {
-        align-items: center;
-        color: var(--color-fg);
-        display: flex;
-        gap: 0.25em;
-        padding: var(--spacing);
-        text-decoration: none;
-        transition: var(--transition-duration);
+.nav-main a {
+    align-items: center;
+    color: var(--color-fg);
+    display: flex;
+    gap: 0.25em;
+    padding: var(--spacing);
+    text-decoration: none;
+    transition: var(--transition-duration);
 
-        &:hover {
-            color: var(--color-accent);
-        }
-    }
+}
+
+.nav-main a:hover {
+    color: var(--color-accent);
 }
 
 .button-nav-main {
@@ -725,31 +726,41 @@ a {
     }
 
     .nav-main {
-        align-items: flex-end;
-        background: var(--color-grey);
+        align-items: center;
+        background:
+            repeating-linear-gradient(135deg, rgb(255 255 255 / 0.025) 0 1px, transparent 1px 8px),
+            #050505;
         box-sizing: border-box;
         flex-direction: column;
-        font-size: 1.25em;
+        font-size: clamp(1.1rem, 3vw, 1.5rem);
         font-weight: 600;
         height: 100vh;
-        justify-content: flex-start;
-        min-width: var(--nav-main-width);
-        padding: 4em 2em 2em;
+        height: 100dvh;
+        justify-content: center;
+        min-width: 0;
+        overflow-y: auto;
+        padding: calc(5rem + env(safe-area-inset-top, 0px)) 1.5rem calc(2rem + env(safe-area-inset-bottom, 0px));
         position: fixed;
         right: 0;
         top: 0;
         transform: translateX(100%);
         transition: var(--transition-duration);
         z-index: 2;
+        width: 100%;
+    }
 
-        & a {
-            text-align: right;
-            width: 100%;
-        }
+    .nav-main a {
+        box-sizing: border-box;
+        border-bottom: 1px solid rgb(255 255 255 / 0.2);
+        justify-content: center;
+        max-width: 24rem;
+        padding: 0.75rem 1rem;
+        text-align: center;
+        width: 100%;
     }
 
     .wrapper-nav-main.is-active .nav-main {
-        box-shadow: calc(-1*var(--nav-main-width)) 0 0 var(--color-grey-alpha-80);
+        box-shadow: none;
         transform: translateX(0);
     }
 
