@@ -375,25 +375,23 @@ a {
     margin: 0 auto;
     max-width: 60em;
     padding: 2em 1em;
+}
 
-    &.is-centered {
-        text-align: center;
-    }
+.section.is-centered {
+    text-align: center;
+}
 
-    &.has-text-blocks {
-        ul,
-        ol {
-            margin-left: 1.25em;
-        }
+.section.has-text-blocks ul,
+.section.has-text-blocks ol {
+    margin-left: 1.25em;
+}
 
-        ul {
-            list-style: disc;
-        }
+.section.has-text-blocks ul {
+    list-style: disc;
+}
 
-        ol {
-            list-style: decimal;
-        }
-    }
+.section.has-text-blocks ol {
+    list-style: decimal;
 }
 
 /* Margins */
