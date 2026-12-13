@@ -981,6 +981,8 @@ a {
 }
 
 .hero .nav-social svg {
+    display: block;
+    fill: currentColor;
     height: 1.25rem;
     width: 1.25rem;
 }
